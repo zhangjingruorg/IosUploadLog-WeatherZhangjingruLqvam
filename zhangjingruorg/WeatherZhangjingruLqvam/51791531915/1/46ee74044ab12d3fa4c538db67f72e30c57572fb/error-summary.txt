@@ -1,0 +1,1 @@
+签名预检失败（1 项）：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) 描述文件缺少 App Groups权限（com.apple.security.application-groups），需要 group.com.jingru.jr | 签名明细：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) App ID 已自动注册，已自动创建描述文件。能力不匹配，工程要求：App Groups（group.com.jingru.jr）、Keychain Sharing 

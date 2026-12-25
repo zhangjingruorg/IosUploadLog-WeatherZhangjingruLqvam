@@ -1,0 +1,4 @@
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.rain.climate.sage profile=appstore-com.rain.climate.sage-20261225132127230 [id=X6ST66TF75] uuid=966edfd4-dcb5-47ea-8a99-93d8de561147
+签名明细：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) App ID 已自动注册，已自动创建描述文件。能力不匹配，工程要求：App Groups（group.com.jingru.jr）、Keychain Sharing
+Error: 签名预检失败（1 项）：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) 描述文件缺少 App Groups权限（com.apple.security.application-groups），需要 group.com.jingru.jr | 签名明细：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) App ID 已自动注册，已自动创建描述文件。能力不匹配，工程要求：App Groups（group.com.jingru.jr）、Keychain Sharing
