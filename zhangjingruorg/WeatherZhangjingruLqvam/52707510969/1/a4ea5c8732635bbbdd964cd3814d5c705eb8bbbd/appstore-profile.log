@@ -1,0 +1,5 @@
+Bundle ID 资源匹配：com.rain.climate.sage -> 46SXF92KX4
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.rain.climate.sage profile=appstore-com.rain.climate.sage-20261230075902728 [id=C295PUFP5D] uuid=db0811ec-038b-4e3b-94e3-dbfadd3fa4dc
+签名明细：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：WeatherKit（天气）、App Groups（group.com.jingru.jr）、Keychain Sharing
+Error: 签名预检失败（2 项）：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) 描述文件缺少 WeatherKit（天气）权限（com.apple.developer.weatherkit） | 主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) 描述文件缺少 App Groups权限（com.apple.security.application-groups），需要 group.com.jingru.jr | 签名明细：主应用 WeatherZhangjingruLqvam (com.rain.climate.sage) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：WeatherKit（天气）、App Groups（group.com.jingru.jr）、Keychain Sharing
